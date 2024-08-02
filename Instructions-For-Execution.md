@@ -1,7 +1,7 @@
 # INSTRUCTIONS
 
 ## Clone the repository
-_' git clone https://github.com/vaishnavickjnvbgk/Digital-Twin-of-Ship-Hull-Corrosion.git '_
+_' git clone https://github.com/Xainab-U/Digital-Twin-of-Ship-Hull-Corrosion-Real-Time-Visualization-and-Analysis.git '_
 
 ## Setup development environment
 ### VSCode
